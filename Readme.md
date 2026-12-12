@@ -7,7 +7,7 @@
 An Android app (Java + XML) for selling **laptops and mobiles**.
 It contains the screens of **Assignment 2** and the new features of **Assignment 3**.
 
-**Student:** Your Name | **Roll No:** Your Roll Number
+**Student:** Waleed Abdullah | **Roll No:** 24-ARID-973
 
 ---
 
